@@ -134,7 +134,9 @@ http://m3u.tvcluboficial.com/free/ReachBot/Kip/314.m3u8|user-agent=Mozilla/5.0 (
 #EXTINF:-1 tvg-id="dsports" tvg-name="DSports Prueba" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/2e/DirecTVGo_Icon.png/revision/latest?cb=20210702223320" group-title="⚽ Deportes - DSports",DSports GO
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 http://38.252.208.34:40000/play/a0at
-#EXTINF:-1 tvg-id="eventos.telefe.op.1" tvg-name="Eventos" group-title="⚽ Deportes - Eventos",Eventos [Telefe Op 1]
+#EXTINF:-1 tvg-logo="http://dtil.tmsimg.com/assets/s109752_ll_h15_ab.png?w=360&h=270" group-title="⚽️ DEPORTES",DSPORTS 2FHD
+http://191.97.59.33:8000/play/a09t/index.m3u8
+#EXTINF:-1 tvg-id="eventos.telefe.op.1" tvg-name="argentina" group-title="⚽ argentina",Telefe Op 3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/1131.m3u8|user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 #EXTINF:-1 tvg-id="star.channel.hd" tvg-name="Star Channel HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/star-channel-br.png" group-title="🎬 Películas y HBO",Star Channel HD
