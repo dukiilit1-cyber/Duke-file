@@ -19,6 +19,8 @@ http://45.134.141.161:2200/ARG/TELEFE_HD/tracks-v1a1/mono.m3u8
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.mitelefe.com/
 https://us-b4-p-e-zs14.cdn.mdstrm.com/live-stream-gdai/6a024684fd4ca6a938f3a118/linear/hls/pa/event/ZTApTmdVQWOhwTvIXtIGXQ/stream/d1e32b12-cdd1-494c-bced-3546c82a2d61:TUL/variant/1b42da22ff97bf390d7fe0dbaab7ba1f/bandwidth/1808281.m3u8?aid=69dfb44d09ecc98dc876969f&access_token=cSRM8Tpi08BxHWjxQjCPuj5gWs81i6iIy7ZFHgFZWxqYHCt91tQGNbVg2UOQomcAolBChZeUgiU&adInsertionGoogleStreamId=d1e32b12-cdd1-494c-bced-3546c82a2d61%3ATUL&pid=6xD7WW3rxmvcoVbNgcbhOLMdOQxe1zwe&sid=SzGMhhPoe1yxMxze7KjRMDyWnIuIWoLo&uid=6EOcFTHl4BEnzNDj8JvazWMcbcv978y3&es=us-b4-p-e-zs14.cdn.mdstrm.com&ote=1795832465734&ot=F70Ks9uImwg-t1uPMmKNuA&proto=https&pz=us
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAzOTl_GGPeoefujl7ho_NZDHN-NU8gHYQ_47UcMsAEPowivmXCcLZR2Wi&s=10" group-title="🇦🇷 Argentina",AR Telefe FHD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/874.m3u8
 #EXTINF:-1 tvg-id="telefe.internacional" tvg-name="Telefe | Internacional" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/telefe-ar.png" group-title="🇦🇷 Argentina",Telefe | Internacional
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/1166.m3u8|user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
@@ -96,6 +98,8 @@ http://45.134.141.161:2200/ARG/ESPN_Premium_Argentina_HD/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="espn.premium.hd" tvg-name="ESPN Premium HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-premium-lam.png" group-title="⚽ Deportes - ESPN",ESPN Premium HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8|user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK9oF6L0yf6P-TQ9VUyU7Dh3E7e5irP3ujvJCtqrxzKQ&s=10" group-title=" ⚽ Deportes - ESPN"ESPN premium FHD op2
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/405.m3u8
 #EXTINF:-1 tvg-id="espn.deportes" tvg-name="ESPN Deportes" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/espn-deportes-us.png" group-title="⚽ Deportes - ESPN",ESPN Deportes
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/1165.m3u8|user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
@@ -260,6 +264,9 @@ https://stmv2.srvif.com/cuscoplay/cuscoplay/playlist.m3u8
 https://canaletaplus.com:3922/live/cosmoslive.m3u8
 #EXTINF:-1 tvg-id="bum.television" tvg-name="Bum Television" tvg-logo="https://i.imgur.com/I0eGYI0.png" group-title="📺 Series y Entretenimiento",Bum Television
 https://movil.ejeserver.com/live/visiondorada.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQX-RWdMJ_NHcTVNesFGVd5nE4q2T9gsSmNfaTGPLU9Q&s=10" group-title="
+Series y Entretenimiento"",MTV HD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/680.m3u8
 #EXTINF:-1 tvg-id="mi.tv" tvg-name="MI TV" tvg-logo="https://cdn-icons-png.flaticon.com/512/716/716429.png" group-title="📺 Series y Entretenimiento",MI TV
 https://mitv.getstreamhosting.com:1936/live/live/chunklist_w1917734841.m3u8
 #EXTINF:-1 tvg-id="smallville.24.7" tvg-name="Smallville 24/7" tvg-logo="https://m.media-amazon.com/images/I/719hq8g2L4L._AC_UF894,1000_QL80_.jpg" group-title="🎞️ 24/7 - Series",Smallville 24/7
