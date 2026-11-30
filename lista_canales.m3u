@@ -12,6 +12,8 @@ https://livetrx01.vodgc.net/eltrecetv/index.m3u8
 #EXTINF:-1 tvg-id="telefe.hd" tvg-name="Telefe | HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/telefe-ar.png" group-title="🇦🇷 Argentina",Telefe | HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8|user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5aJaTJVRH16NwwbgA3yL6hJehPokzRLOcyL7lHJn_QQ&s=10" group-title="Entretenimiento",Telefe Buenos Aires FHD
+http://45.134.141.161:2200/ARG/TELEFE_HD/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="telefe.hd.geo.blocked" tvg-name="Telefe 2 HD" tvg-logo="https://media.telebajocero.com/p/7a6374a3309fae7eeee68a7fa9e0b5e3/adjuntos/225/imagenes/000/911/0000911250/1200x675/smart/telefejpg.jpg" group-title="🇦🇷 Argentina",Telefe 2HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
