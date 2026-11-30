@@ -264,7 +264,7 @@ https://stmv2.srvif.com/cuscoplay/cuscoplay/playlist.m3u8
 https://canaletaplus.com:3922/live/cosmoslive.m3u8
 #EXTINF:-1 tvg-id="bum.television" tvg-name="Bum Television" tvg-logo="https://i.imgur.com/I0eGYI0.png" group-title="📺 Series y Entretenimiento",Bum Television
 https://movil.ejeserver.com/live/visiondorada.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQX-RWdMJ_NHcTVNesFGVd5nE4q2T9gsSmNfaTGPLU9Q&s=10" group-title="
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQX-RWdMJ_NHcTVNesFGVd5nE4q2T9gsSmNfaTGPLU9Q&s=10"tvg-name="🇲🇽MTV FHD" group-title="
 Series y Entretenimiento"",MTV HD
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/680.m3u8
 #EXTINF:-1 tvg-id="mi.tv" tvg-name="MI TV" tvg-logo="https://cdn-icons-png.flaticon.com/512/716/716429.png" group-title="📺 Series y Entretenimiento",MI TV
