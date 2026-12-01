@@ -46,6 +46,9 @@ https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8|user-agent=Mozilla/5.0 (L
 #EXTINF:-1 tvg-id="c5n" tvg-name="C5N" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/c5n-ar.png" group-title="🇦🇷 Argentina - Noticias",C5N
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 http://45.134.141.161:2200/ARG/C5N/index.m3u8|user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+
+#EXTINF:-1 tvg-id="SBT" tvg-name="SBT FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSFyxOLExbo80movSfDwBnsDdsL2j-g6AhGYgSEfSZOg&s=10" group-title="🧒 BRASIL",SBT FHD 🇧🇷
+http://138.59.227.20:8000/play/a07r/index.m3u8
 #EXTINF:-1 tvg-id="tyc.sports.hd" tvg-name="TyC Sports HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tyc-sports-ar.png" group-title="⚽ Deportes - Argentina (TyC / TNT)",TyC Sports HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/1143.m3u8|user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
