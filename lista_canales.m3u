@@ -150,6 +150,27 @@ http://191.97.59.33:8000/play/a09t/index.m3u8
 #EXTINF:-1 tvg-id="eventos.telefe.op.1" tvg-name="argentina" group-title="⚽ argentina",Telefe Op 3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/1131.m3u8|user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt8xJonxVR3V1dWCq3l09qL0YBEisrYd3WMX4x5ZdHuw&s=10" group-title="HBO☢️",HBO 2
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/30.m3u8
+
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://www.pngall.com/wp-content/uploads/15/HBO-Logo-PNG-Photo.png" group-title="HBO☢️", HBO family 
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/31.m3u8
+
+#EXTINF:-1 tvg-logo="https://television.com.ar/wp-content/uploads/2024/05/%E2%96%B7-%C2%BFSabes-que-significa-HBO-Su-primer-logo-lo-decia.jpg" group-title="HBO☢️",HBO FHD
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/32.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://www.nicepng.com/png/detail/233-2333073_hbo-signature-latin-atlansia-hbo-signature-logo-png.png" group-title="HBO☢️",HBO signature
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/34.m3u8
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxo8oW6qEm3KVfPLZgWT87X4sjK5tz9wfHdwM2gmeSBQ&s=10" group-title="HBO☢️",HBO EXTREME 
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/35.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/dreamlogos/images/3/33/HBO_Plus_2006_%28Green%29.svg/revision/latest/scale-to-width-down/340?cb=20251013214241" group-title="HBO☢️",HBO +
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/35.m3u8
+
+
 #EXTINF:-1 tvg-id="star.channel.hd" tvg-name="Star Channel HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/star-channel-br.png" group-title="🎬 Películas y HBO",Star Channel HD
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8
 #EXTINF:-1 tvg-id="warner.channel.hd" tvg-name="Warner Channel HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/warner-channel-br.png" group-title="🎬 Películas y HBO",Warner Channel HD
