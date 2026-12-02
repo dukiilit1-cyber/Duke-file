@@ -1,13 +1,9 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="CANAL 7 FHD" tvg-name="CANAL 7 FHD" tvg-logo="https://escuchandolasnoticias.com.ar/wp-content/uploads/2026/10/images-2026-10-18T084917.655.jpg" group-title="🇦🇷 Argentina",CANAL 7 FHD
 https://cdn-zapster-ros.trapemn.tv:1936/zapster-hls/tvpublica.stream/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI---CVI.png" group-title="🇦🇷 Argentina",CVI - 5 TV - Puerto Iguaz - CVI 
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI---CVI.png" group-title="🇦🇷 Argentina",CVI 
 https://radiosargentina.com.ar/php/artvDI.php?id=ARMIPUERT____5_CVI_______
 
-#EXTINF:-1 tvg-name="Canal 7 [Player 2] [1080p FHD]" tvg-logo="https://i.imgur.com/7k12EP3.png" group-title="🇦🇷 Argentina",Canal 7 [Player 2] [1080p FHD]
-#EXTVLCOPT:http-user-agent=ExoPlayerLib/2.19.1 (Linux; Android 14) ExoPlayerLib/2.19.1
-#EXTHTTP:{"User-Agent": "ExoPlayerLib/2.19.1 (Linux; Android 14) ExoPlayerLib/2.19.1", "Referer": "https://www.google.com/"}
-https://g4.vxral-slo.transport.edge-access.net/b16/ngrp:c7_vivo01_dai_source-20001_all/c7_vivo01_dai_source-20001_1080p.m3u8
 #EXTINF:-1 tvg-id="el.trece.FHD" tvg-name="El Trece FHD" tvg-logo="https://images-tools.cadena3.com/tools/r/f8836aff-5734-40c1-9fb3-4743fbd0ca39.jpg?width=1200&height=1190" group-title="🇦🇷 Argentina",El Trece FHD
 http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/ElTreceHD.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="el.trece.1080p" tvg-name="El Trece (1080p)" tvg-logo="https://i.imgur.com/TrgBAdA.png" group-title="🇦🇷 Argentina",El Trece (1080p)
