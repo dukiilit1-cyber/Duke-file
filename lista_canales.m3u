@@ -3,7 +3,7 @@
 https://cdn-zapster-ros.trapemn.tv:1936/zapster-hls/tvpublica.stream/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI---CVI.png" group-title="🇦🇷 Argentina",CVI 
 https://radiosargentina.com.ar/php/artvDI.php?id=ARMIPUERT____5_CVI_______
-#EXTINF:-1 tvg-id="Telefe.FHD" tvg-name="Telefe FHD" tvg-logo="https://www.totalmedios.com/img/noticias/2026/01/6968dda7b2eea.jpg" group-title="🇦🇷 Argentina",TELEFEE FHD
+#EXTINF:-1 tvg-id="Telefe.FHD" tvg-name="Telefe FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcXsuBr505SIErZDW46GWeP7hirByibn4a4hi958vd9w&s=10" group-title="🇦🇷 Argentina",TELEFEE FHD
 http://181.209.37.74:8001/play/a08a/index.m3u8?token=miguel2026
 #EXTINF:-1 tvg-id="Telefe.2FHD" tvg-name="Telefe 2FHD" tvg-logo="https://www.totalmedios.com/img/noticias/2026/01/6968dda7b2eea.jpg" group-title="🇦🇷 Argentina",TELEFE 2 FHD
 http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/TelefeHD.stream/playlist.m3u8
