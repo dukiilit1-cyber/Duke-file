@@ -141,6 +141,10 @@ http://191.97.59.33:8000/play/a09t/index.m3u8
 #EXTINF:-1 tvg-id="eventos.telefe.op.1" tvg-name="argentina" group-title="⚽ argentina",Telefe Op 3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/1131.m3u8|user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+
+#EXTINF:-1 tvg-logo="https://creations.panzoid.com/creation-thumbnails/430242.jpg" group-title="HBO☢️",HBO HD2
+http://38.252.208.34:40000/play/a0m0
+
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt8xJonxVR3V1dWCq3l09qL0YBEisrYd3WMX4x5ZdHuw&s=10" group-title="HBO☢️",HBO 2
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/30.m3u8
 
