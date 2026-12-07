@@ -128,6 +128,9 @@ http://m3u.tvcluboficial.com/free/ReachBot/Kip/468.m3u8|user-agent=Mozilla/5.0 (
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 http://181.209.37.74:8001/play/a0ee/index.m3u8?token=miguel2026|user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 
+#EXTINF:-1 tvg-id="dsports.2.hd" tvg-name="CLARO SPORTS FHD" tvg-logo="https://play-lh.googleusercontent.com/_bNoeq0WpjUgDzOgvFYqQkGT5Cqo6ivOyTvAWQt1OOGeG099e210P8hlVMlmQJOSDlFrTAEQgz6LTbGYWqnj" group-title="⚽ Deportes - DSports",CLARO SPORTS 
+http://38.252.208.34:40000/play/a0l1
+
 #EXTINF:-1 tvg-id="dsports.2.hd" tvg-name="🇦🇷DSports 2 FHD" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/skuq0t1642114108.png" group-title="⚽ Deportes - DSports",🇦🇷DSports 2 FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 http://38.252.208.34:40000/play/a0l5|user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
