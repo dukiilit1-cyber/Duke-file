@@ -132,7 +132,7 @@ http://181.209.37.74:8001/play/a0ee/index.m3u8?token=miguel2026|user-agent=Mozil
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/1144.m3u8|user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 #EXTINF:-1 tvg-id="dsports" tvg-name="DSports +" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/dsports-plus-lam.png" group-title="⚽ Deportes - DSports",DSports +
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
-http://m3u.tvcluboficial.com/free/ReachBot/Kip/314.m3u8|user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+http://38.252.208.34:40000/play/a0l7|user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 #EXTINF:-1 tvg-id="dsports" tvg-name="DSports Prueba" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/2e/DirecTVGo_Icon.png/revision/latest?cb=20210702223320" group-title="⚽ Deportes - DSports",DSports GO
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 http://38.252.208.34:40000/play/a0at
