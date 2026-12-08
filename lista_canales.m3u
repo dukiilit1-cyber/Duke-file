@@ -529,7 +529,7 @@ http://138.59.227.20:8000/play/a083/index.m3u8
 #EXTINF:-1 tvg-id="cartoon.network.latam" tvg-name="Cartoon Network Latam" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cartoon-network-us.png" group-title="🧒 Infantil",Cartoon Network Latam
 http://181.78.78.66:8000/play/a0aw
 #EXTINF:-1 tvg-id="discovery.kids" tvg-name="Discovery Kids" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/discovery-kids-br.png" group-title="🧒 Infantil",Discovery Kids
-http://138.59.227.20:8000/play/a07r/index.m3u8
+http://186.148.196.100:8000/play/a00s
 #EXTINF:-1 tvg-id="disney.channel.hd" tvg-name="Disney Channel HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/disney-channel-us.png" group-title="🧒 Infantil",Disney Channel HD
 http://38.252.208.34:40000/play/a0g3
 #EXTINF:-1 tvg-id="disney.junior" tvg-name="Disney Junior" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/disney-jr-us.png" group-title="🧒 Infantil",Disney Junior
