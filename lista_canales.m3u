@@ -527,7 +527,7 @@ http://iptvpremium.ink:55577/Segund823/Segund823s/167585
 #EXTINF:-1 tvg-id="cartoon.network.hd" tvg-name="Cartoon Network HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cartoon-network-us.png" group-title="🧒 Infantil",Cartoon Network HD
 http://138.59.227.20:8000/play/a083/index.m3u8
 #EXTINF:-1 tvg-id="cartoon.network.latam" tvg-name="Cartoon Network Latam" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cartoon-network-us.png" group-title="🧒 Infantil",Cartoon Network Latam
-https://cdn-zapster-ros.trapemn.tv:1936/CD-LATAM/Cartoon_Network/playlist.m3u8
+http://181.78.78.66:8000/play/a0aw
 #EXTINF:-1 tvg-id="discovery.kids" tvg-name="Discovery Kids" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/discovery-kids-br.png" group-title="🧒 Infantil",Discovery Kids
 http://138.59.227.20:8000/play/a07r/index.m3u8
 #EXTINF:-1 tvg-id="disney.channel.hd" tvg-name="Disney Channel HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/disney-channel-us.png" group-title="🧒 Infantil",Disney Channel HD
