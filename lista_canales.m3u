@@ -89,6 +89,10 @@ http://dai.google.com/linear/hls/event/5OEEtA9FR-yrvhNE5K8PQQ/master.m3u8
 #EXTINF:-1 tvg-id="todo.noticias.tn" tvg-name="Todo Noticias (TN)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tn-todo-noticias-ar.png" group-title="🇦🇷 Argentina - Noticias",Todo Noticias (TN)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8|user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+
+#EXTINF:-1 tvg-name="TELENOVELAS 🇲🇽" tvg-logo="https://i.ytimg.com/vi/ZnFKDtUBpeo/sddefault.jpg" group-title="NOVELAS", TELENOVELAS 🇲🇽
+http://45.186.254.75:8000/play/a0i4/index.m3u8
+
 #EXTINF:-1 tvg-id="tnt.sports.hd" tvg-name="2TNT Sports FHD" tvg-logo="https://www.gtd.cl/documents/862366/16253341/TntSportsPremium.jpg/8c93110a-7a4e-0f4e-6138-19a59b44fd8a?t=1771872214509" group-title="🇦🇷 Argentina - Deportes",2TNT Sports FHD
 http://iptvpremium.ink:55577/Segund823/Segund823s/167260
 #EXTINF:-1 tvg-id="tnt.sports.hd" tvg-name="TNT Sports HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tnt-sports-ar.png" group-title="🇦🇷 Argentina - Deportes",TNT Sports HD
