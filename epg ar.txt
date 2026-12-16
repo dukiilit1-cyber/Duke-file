@@ -1,1 +1,2 @@
 https://iptv-epg.org/files/epg-ar.xml.gz
+https://iptv-epg.org/files/epg-br.xml.gz
