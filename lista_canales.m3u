@@ -48,15 +48,14 @@ https://iptv.ixfo.com.ar:30443/live-HD/MISIONES4/playlist.m3u8
 https://unlimited1-us.dps.live/nettv/nettv.smil/nettv/livestream0/chunks.m3u8?nimblesessionid=1170230107
 #EXTINF:-1 tvg-id="NetTV.ar (src09)" tvg-name="NETTV" tvg-logo="https://images.open-epg.com/16782362.png" group-title="🇦🇷 Argentina - TV Abierta",NETTV
 https://unlimited1-us.dps.live/nettv/nettv.smil/nettv/livestream0/chunks.m3u8?nimblesessionid=1170236465
-#EXTINF:-1 tvg-id="Telefe.ar" tvg-name="TELEFE" tvg-logo="https://images.open-epg.com/x1002.png" group-title="🇦🇷 Argentina - TV Abierta",TELEFE
+#EXTINF:-1 tvg-id="Telefe.ar" tvg-name="TELEFE 1" tvg-logo="https://images.open-epg.com/x1002.png" group-title="🇦🇷 Argentina - TV Abierta",TELEFE
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-#EXTVLCOPT:http-referrer=http://iptvpremium.ink:55577/
-http://iptvpremium.ink:55577/Segund823/Segund823s/546256
-#EXTINF:-1 tvg-id="Telefe.ar" tvg-name="TELEFE" tvg-logo="https://images.open-epg.com/x1002.png" group-title="🇦🇷 Argentina - TV Abierta",TELEFE
-http://iptvpremium.ink:55577/Segund823/Segund823s/546257
-#EXTINF:-1 tvg-id="Telefe.2FHD" tvg-name="Telefe 2FHD" tvg-logo="https://www.totalmedios.com/img/noticias/2026/01/6968dda7b2eea.jpg" group-title="🇦🇷 Argentina - TV Abierta",TELEFE 2 FHD
+http://181.224.255.210:8001/play/a0q5
+#EXTINF:-1 tvg-id="Telefe.ar" tvg-name="TELEFE 2" tvg-logo="https://images.open-epg.com/x1002.png" group-title="🇦🇷 Argentina - TV Abierta",TELEFE 2
+https://cdnbarinas.tvzamora.com/telefe/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="Telefe.2FHD" tvg-name="Telefe 3FHD" tvg-logo="https://www.totalmedios.com/img/noticias/2026/01/6968dda7b2eea.jpg" group-title="🇦🇷 Argentina - TV Abierta",TELEFE 3 FHD
 http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/TelefeHD.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="Telefe.FHD" tvg-name="Telefe FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcXsuBr505SIErZDW46GWeP7hirByibn4a4hi958vd9w&s=10" group-title="🇦🇷 Argentina - TV Abierta",TELEFEE FHD
+#EXTINF:-1 tvg-id="Telefe.FHD" tvg-name="Telefe 4FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcXsuBr505SIErZDW46GWeP7hirByibn4a4hi958vd9w&s=10" group-title="🇦🇷 Argentina - TV Abierta",TELEFEE 4 FHD
 http://181.209.37.74:8001/play/a08a/index.m3u8?token=miguel2026
 #EXTINF:-1 tvg-id="TVPublica.ar (src09)" tvg-name="TV PUBLICA" tvg-logo="https://images.open-epg.com/x1012.png" group-title="🇦🇷 Argentina - TV Abierta",TV PUBLICA
 https://g4.proy-hor.transport.edge-access.net:443/b16/ngrp:c7_vivo01_dai_source-20001_all/c7_vivo01_dai_source-20001_480p.m3u8
